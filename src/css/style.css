@@ -1,0 +1,601 @@
+body{
+    background-color: #fff;
+}
+/* =================================================================================================== */
+/* ============================================================== Main Navigation ==================== */
+/* =================================================================================================== */
+.container-aside{
+    inset: 0;
+    z-index: -99;
+    position: fixed;
+    background: #27212100;
+    backdrop-filter: blur(0px);
+}
+.container-aside.active{
+    z-index: 99;
+    background: #2721219b;
+    backdrop-filter: blur(5px);
+}
+.container-aside.active .main-aside{
+    transform: translateX(0)
+}
+.main-aside{
+    max-width: 30%;
+    background: #f6f3f1;
+    transform: translateX(-100%)
+}
+.tittle-aside{
+    margin: 1.7em 1em 0 1em;
+}
+.wrapper-aside{
+    gap: 10px;
+    margin-top: 2em;
+    flex-direction: column;
+}
+.box-aside{
+    border-left: 5px solid #44373700;
+    position: relative;
+}
+.box-aside:hover{
+    border-left: 5px solid #443737;
+}
+.box-aside>div{
+    margin: 0 1em;
+    border-radius: 6px;
+    background: #eeeeee;
+}
+.box-aside h4{
+    padding: 10px 15px;
+}
+.btn-aside i{
+    font-size: 2em;
+    color: #6f625e;
+}
+.close-aside{
+    display: none;
+}
+.close-aside i{
+    font-size: 2em;
+    color: #f6f3f1;
+}
+/* =================================================================================================== */
+/* ============================================================== Main Navigation ==================== */
+/* =================================================================================================== */
+.main-nav{
+    margin-top: 1em;
+}
+/* =================================================================================================== */
+/* ================================================================== Main Header ==================== */
+/* =================================================================================================== */
+.container-header{
+    margin-top: 1em;
+}
+.thum-header{
+    height: 31em;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+/* =================================================================================================== */
+/* =========================================================== Main Tittle Header ==================== */
+/* =================================================================================================== */
+.container-tittle-head{
+    margin-top: 2em;
+}
+.main-tittle-head{
+    margin: 20px 0;
+}
+.main-tittle-head h2{
+    font-size: 1.3em;
+    max-width: 22em;
+}
+.main-tittle-head h5{
+    max-width: 30em;
+}
+/* =================================================================================================== */
+/* =================================================================== Main Stand ==================== */
+/* =================================================================================================== */
+.wrapper-stand{
+    gap: 10px;
+}
+.box-stand{
+    width: 100%;
+    display: flex;
+    position: relative;
+}
+.thum-stand{
+    display: flex;
+    width: 100%;
+}
+.thum-stand img{
+    object-fit: cover;
+    max-height: 10em;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+/* =================================================================================================== */
+/* =================================================================== Main Story ==================== */
+/* =================================================================================================== */
+.container-story{
+    margin-top: 4em;
+    background: #eeeeee;
+}
+.main-story{
+    margin: 2em 0 0 0;
+}
+.tittle-story h2{
+    font-size: 1.3em;
+    max-width: 22em;
+}
+.tittle-story h5{
+    max-width: 30em;
+}
+.wrapper-story{
+    gap: 10px;
+    margin: 2em 0;
+    overflow: auto;
+    scroll-behavior: smooth;
+    position: relative;
+    border-radius: 8px;
+    grid-template-columns: repeat(7, 1fr);
+}
+.box-story{
+    height: 24em;
+    width: 16em;
+}
+.box-story:nth-child(1){
+    min-width: 31em;
+}
+.box-story>div{
+    height: 100%;
+    position: relative;
+}
+.box-story:hover img{
+    transform: scale(1.2);
+}
+.box-story:hover .subtittle-story-box{
+    background: #272121b9
+}
+.box-story:hover .subtittle-story-box h2{
+    margin-bottom: 1em;
+}
+.box-story:hover .subtittle-story-box>div{
+    margin: 2em 1em 1em 1em;
+}
+.box-story:hover .subtittle-story-box a{
+    height: 3em;
+    opacity: 1;
+}
+.subtittle-story{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    z-index: 2;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 8px;
+    background: linear-gradient(#2721218b 7%, #ffffff00 50%, #2721215d);
+    position: absolute;
+}
+.subtittle-story>div:nth-child(1){
+    margin: 1em 1em;
+}
+.subtittle-story-box{
+    display: flex;
+    border-radius: 0 0 8px 8px;
+    /* background: red; */
+}
+.subtittle-story-box>div{
+    margin: 1em 1em;
+    width: 100%;
+}
+.subtittle-story h2{
+    color: #e6dfdb;
+}
+.subtittle-story h3{
+    color: #e6dfdb;
+}
+.subtittle-story h4{
+    color: #b6b3b1;
+}
+.subtittle-story-box a{
+    overflow: hidden;
+    height: 0;
+    display: flex;
+    opacity: 0;
+    border-radius: 25px;
+}
+.subtittle-story-box button{
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 13px 0;
+    border-radius: 25px;
+    background: #20C163;
+    color: #0A1015;
+    /* color: #eeeeee; */
+}
+.thum-story{
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+.thum-story img{
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* =================================================================================================== */
+/* ================================================================= Main Another ==================== */
+/* =================================================================================================== */
+.container-another{
+    margin-top: 4em;
+}
+.tittle-another{
+    margin: 2em 0 0 0;
+}
+.tittle-another h2{
+    font-size: 1.3em;
+    max-width: 22em;
+}
+.tittle-another h5{
+    max-width: 30em;
+}
+.wrapper-another{
+    gap: 10px;
+    margin-top: 2em;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+}
+.subtittle-another{
+    position: absolute;
+}
+.thum-another{
+    width: 100%;
+    height: 11em;
+}
+.thum-another img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* =================================================================================================== */
+/* ===================================================================== Main Buy ==================== */
+/* =================================================================================================== */
+.container-buy{
+    margin-top: 4em;
+}
+.main-buy{
+    background: #eeeeee;
+    border-radius: 8px;
+}
+.tittle-buy{
+    margin: 23px 0 0 2em;
+}
+.wrapper-buy{
+    gap: 10px;
+    margin: 23px 2em;
+}
+.wrapper-buy a{
+    width: 100%;
+}
+.box-buy{
+    /* width: 100%; */
+    height: 16em;
+    display: flex;
+    border-radius: 8px;
+    background: #272121;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+.box-buy>div{
+    margin: 30px 20px;
+}
+.icon-buy i{
+    color: #6f625e;
+    font-size: 4em;
+}
+.subtittle-buy{
+    margin-top: 2em;
+}
+.subtittle-buy h3{
+    color: #e6dfdb;
+}
+.subtittle-buy h5{
+    color: #b6b3b1;
+    margin-top: 10px;
+}
+/* =================================================================================================== */
+/* ================================================================ Main WhatsApp ==================== */
+/* =================================================================================================== */
+.container-whatsapp{
+    margin: 4em 0;
+}
+.main-whatsapp{
+    border-radius: 8px;
+}
+.wrapper-whatsapp{
+    margin-top: 2em;
+    flex-direction: column;
+}
+.tittle-whatsapp{
+    gap: 21px;
+    padding: 55px 30px 15px 30px;
+    background: #13181C;
+    border-radius: 8px 8px 0 0;
+}
+.tittle-whatsapp h3{
+    color: #e6dfdb;
+    font-size: 23px;
+}
+.tittle-whatsapp h4{
+    color: #b6b3b1;
+    font-size: 14px;
+}
+.thum-whatsapp img{
+    width: 4em;
+    border-radius: 25%;
+}
+.desc-whatsapp{
+    background: #0A1015;
+    border-radius: 0 0 8px 8px;
+    padding: 25px 30px 2em 30px;
+}
+.desc-whatsapp h5{
+    color: #b6b3b1;
+    margin-top: 10px;
+    line-height: 1.6em;
+}
+.desc-whatsapp button{
+    margin-top: 2em;
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 13px 0;
+    border-radius: 20px;
+    background: #20C163;
+    color: #0A1015;
+}
+.btn-whatsapp{
+    margin-top: 3em;
+}
+/* =================================================================================================== */
+/* ================================================================== Main Lokasi ==================== */
+/* =================================================================================================== */
+.container-lokasi{
+    margin: 7em 0;
+}
+.tittle-lokasi{
+    max-width: 40em;
+}
+.tittle-lokasi h2{
+    font-size: 2em;
+}
+.tittle-lokasi h4{
+    margin-top: 10px;
+    color: #5a5a5a;
+}
+.tittle-lokasi h5{
+    margin-top: 10px;
+    color: #898989;
+    line-height: 1.6em;
+}
+.tittle-lokasi button{
+    padding: 10px 40px;
+    border: none;
+    color: #b6b3b1;
+    margin-top: 3em;
+    border-radius: 20px;
+    background: #272121;
+}
+.map{
+    width: 40%;
+    display: flex;
+}
+.map iframe{
+    width: 100%;
+    border: none;
+    min-height: 24em;
+    border-radius: 8px;
+}
+/* =================================================================================================== */
+/* ================================================================ Main Settings ==================== */
+/* =================================================================================================== */
+.container-settings{
+    margin-top: 2em;
+    position: relative;
+    /* background: red;  */
+}
+.tittle-settings{
+    padding: 5px 15px;
+    border-radius: 8px;
+    align-items: center;
+    background: #f6f3f1;
+    justify-content: space-between;
+}
+.tittle-settings.active i {
+    transform: rotate(90deg);
+}
+.wrapper-settings{
+    opacity: 0;
+    gap: 10px;
+    /* height: 100%; */
+    max-height: 0;
+    scroll-behavior: smooth;
+    /* max-width: 65em; */
+    position: relative;
+    overflow-y: hidden;
+    grid-template-columns: repeat(3, 1fr);
+}
+.wrapper-settings.active{
+    opacity: 1;
+    max-height: 100%;
+    margin-top: 1em;
+    /* background: red; */
+}
+.box-settings{
+    position: relative;
+    min-height: 13em;
+    overflow: hidden;
+    background: #272121;
+    border-radius: 8px;
+}
+.box-settings.active{
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+.box-settings.active .cover-aktif{
+    width: 100%;
+}
+.box-settings:nth-child(1){
+    grid-row: 1 / span 2;
+}
+.box-settings:nth-child(1) .desc-settings{
+    flex-direction: column-reverse;
+}
+.box-settings:nth-child(1) .subtittle-settings .light{
+    opacity: 0;
+    position: absolute;
+}
+.box-settings:nth-child(1).active .subtittle-settings .light{
+    opacity: 1;
+}
+.box-settings:nth-child(1).active .subtittle-settings .dark{
+    opacity: 0;
+}
+.box-settings:nth-child(1) .thum-settings{
+    align-items: flex-end;
+}
+.box-settings:nth-child(1) .thum-settings i{
+    font-size: 26em;
+    color: #6f625e;
+    position: absolute;
+    transform: translate(.3em, -.4em) rotateZ(-90deg);
+}
+.box-settings:nth-child(1).active .thum-settings .bxs-moon{
+    opacity: 0;
+    transform: translate(.3em, -.4em) rotateZ(270deg);
+}
+.box-settings:nth-child(1).active .thum-settings .bxs-sun{
+    opacity: .8;
+    transform: translate(.3em, -.4em) rotateZ(-270deg);
+}
+.box-settings .thum-settings .bxs-sun{
+    opacity: 0;
+}
+.box-settings:nth-child(2){
+    grid-column: 2 / span 2;
+}
+.box-settings:nth-child(5){
+    grid-column: 1 / span 2;
+}
+.box-settings:nth-child(6) .desc-settings{
+    flex-direction: column;
+}
+.cover-aktif{
+    width: 0;
+    inset: 0;
+    z-index: 1;
+    position: absolute;
+    border-radius: 8px;
+    background: #443737;
+}
+.desc-settings{
+    z-index: 2;
+    width: 100%;
+    justify-content: space-between;
+    position: relative;
+}
+.subtittle-settings{
+    margin: 20px 15px;
+}
+.subtittle-settings h3{
+    color: #f6f3f1;
+}
+.subtittle-settings h4{
+    color: #b6b3b1;
+    font-size: 14px;
+}
+.subtittle-settings h5{
+    margin-top: 7px;
+    color: #b6b3b1;
+}
+.subtittle-settings h5 strong{
+    margin-top: 7px;
+    color: #e6dfdb;
+}
+.thum-settings{
+    display: flex;
+    flex-direction: column;
+}
+.thum-settings i{
+    font-size: 7em;
+    color: #f6f3f1;
+    opacity: .8;
+}
+/* =================================================================================================== */
+/* ================================================================== Main Footer ==================== */
+/* =================================================================================================== */
+.container-footer{
+    margin-top: 4em;
+    min-height: 20em;
+    background: #272121;
+}
+.main-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 2em 0 10px 0;
+}
+.subtittle-footer h2{
+    font-size: 3em;
+    color: #e6dfdb;
+}
+.desc-footer{
+    max-width: 40em;
+}
+.desc-footer h5{
+    color: #b6b3b1;
+    line-height: 1.6em;
+}
+.design-dev h5{
+    margin-top: 3em;
+    color: #b6b3b1;
+    padding-top: 10px;
+    border-top: 1px solid #6f625e;
+}
+@media screen and (max-width: 1380px) {
+    .main-header{
+        margin: 0 12px;
+    }
+    .main-tittle-head{
+        margin: 20px 12px 20px 12px;
+    }
+    .main-stand{
+        margin: 0 12px;
+    }
+    .tittle-story{
+        margin: 0 12px;
+    }
+    .wrapper-story{
+        margin: 2em 12px;
+    }
+    .main-another{
+        margin: 0 12px;
+    }
+    .main-buy{
+        margin: 0 12px;
+    }
+    .main-whatsapp{
+        margin: 0 12px;
+    }
+    .main-lokasi{
+        margin: 0 12px;
+    }
+    .main-settings{
+        margin: 0 12px;
+    }
+    .main-footer{
+        margin: 2em 12px 10px 12px;
+    }
+}
